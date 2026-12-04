@@ -1,0 +1,1 @@
+Sample file 2 for Playwright multiple file upload test TAP-020.
