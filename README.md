@@ -83,3 +83,7 @@ npm run clean:results            # Explicitly clear ./allure-results and ./test-
    npm test
    npm run report:allure:generate
    ```
+## Jenkins CI
+
+This project uses Jenkins Pipeline to execute Playwright tests,
+TypeScript checks, ESLint, and generate Allure reports.
